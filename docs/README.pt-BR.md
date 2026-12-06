@@ -7,7 +7,7 @@
 **Activity Settings Templates** (`local_activitysettingstemplates`), em português, **Modelos de Configuração de Atividades**, é um plugin local para o Moodle, centrado no professor. Ele permite salvar as configurações selecionadas de atividades como modelos pessoais reutilizáveis e aplicá-las posteriormente a atividades do mesmo tipo.
 
 > Versão pública: **1.0.0**  
-> Moodle: **4.5–5.2**  
+> Moodle: **4.5–5.3**  
 > Licença: **GNU GPL v3 ou posterior**
 
 ## Objetivo
