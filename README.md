@@ -9,7 +9,7 @@
 The plugin reduces repetitive configuration work, configuration errors, and cognitive load while keeping Moodle's native activity forms, validation, permissions, and save workflow in control.
 
 > Public release: **1.0.0**  
-> Moodle: **4.5–5.2**  
+> Moodle: **4.5–5.3**  
 > License: **GNU GPL v3 or later**
 
 Documentation: **English** | [Português (Brasil)](docs/README.pt-BR.md) | [Español](docs/README.es.md) 
